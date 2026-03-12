@@ -1,0 +1,13 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(20, 12, 12); /*cor de fundo*/
+    color: rgb(83, 11, 11);
+    font-family: Arial, sans-serif;
+}
+canvas {
+    border: 3px solid rgb(75, 8, 8);
+    box-shadow: 20px rgb(170, 125, 66);
+    background-color: rgb(119, 24, 21); /*fundo interno do jogo*/
+}
